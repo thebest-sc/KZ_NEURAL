@@ -61,7 +61,7 @@ pip install torch
 first of all paste this command to powershell
 
 ```powershell
-cd "$env:USERPROFILE\Desktop"
+cd "$env:USERPROFILE\Desktop\KZ_NEURAL"
 ```
 
 Start the graphical interface:
