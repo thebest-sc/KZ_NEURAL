@@ -60,7 +60,7 @@ pip install torch
 ## Usage
 first of all paste this command to powershell
 
-```bash
+```powershell
 cd "$env:USERPROFILE\Desktop"
 ```
 
