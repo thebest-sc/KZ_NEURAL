@@ -118,10 +118,5 @@ Planned features:
 - Training quality depends heavily on the dataset.
 - It does not have the capabilities of large pretrained language models.
 
-## License
-
-MIT License
-
----
 
 **KZ Neural — Built from scratch, improved by the community.**
