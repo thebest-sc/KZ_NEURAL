@@ -58,6 +58,11 @@ pip install torch
 ```
 
 ## Usage
+first of all paste this command to powershell
+
+```bash
+cd "$env:USERPROFILE\Desktop"
+```
 
 Start the graphical interface:
 
