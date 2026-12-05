@@ -125,3 +125,4 @@ Planned features:
 
 
 **KZ Neural — Built from scratch, improved by the community.**
+the first words  **"Ben küçük bir yabir yay yal"     -KZ_NEURAL**
